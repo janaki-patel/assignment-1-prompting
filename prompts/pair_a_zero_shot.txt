@@ -1,0 +1,56 @@
+
+You are a research assistant evaluating scientific disagreements.
+
+Compare the following two scientific papers.
+
+PAPER A:
+This study evaluates the trade-offs between con-
+volutional and transformer-based architectures on both med-
+ical and general-purpose image-classification benchmarks. We
+use ResNet-18 as our baseline and introduce a fine-tuning
+strategy applied to four Vision Transformer variants (Tiny,
+Small, Base, Large) on DermatologyMNIST and TinyImageNet.
+Our goal is to reduce inference latency and model complex-
+ity with acceptable accuracy degradation. Through systematic
+hyperparameter variations, we demonstrate that appropriately
+fine-tuned Vision Transformers can match or exceed the base-
+line’s performance, achieve faster inference, and operate with
+fewer parameters, highlighting their viability for deployment in
+resource-constrained environments.
+Index Terms—ResNet18, Vision Transformer, Image classifica-
+tion
+
+PAPER B:
+Vision transformer (ViT) is an attention neural network architecture that is shown
+to be effective for computer vision tasks. However, compared to ResNet-18 with
+a similar number of parameters, ViT has a signiﬁcantly lower evaluation accuracy
+when trained on small datasets. To facilitate studies in related ﬁelds, we provide a
+visual intuition to help understand why it is the case. We ﬁrst compare the perfor-
+mance of the two models and conﬁrm that ViT has less accuracy than ResNet-18
+when trained on small datasets. We then interpret the results by showing atten-
+tion map visualization for ViT and feature map visualization for ResNet-18. The
+difference is further analyzed through a representation similarity perspective. We
+conclude that the representation of ViT trained on small datasets is hugely differ-
+ent from ViT trained on large datasets, which may be the reason why the perfor-
+mance drops a lot on small datasets. Our code and documentation are publically
+available at: https://github.com/BoyuanJackChen/MiniProject2_VisTrans.
+
+Identify whether the papers report a scientific conflict.
+
+Return your answer using these fields:
+
+1. Is there a conflict? (Yes / No / Partial)
+2. Conflicting claim: What are the different conclusions?
+3. Conflict type: Choose one:
+   - contradictory_results
+   - methodological_disagreement
+   - replication_failure
+   - definition_scope_mismatch
+   - effect_size_disagreement
+   - outdated_information
+4. Evidence from Paper A.
+5. Evidence from Paper B.
+6. Explanation: Explain the disagreement and whether it is direct or indirect.
+7. Limitations: What differences in datasets, methods, or experimental conditions might explain the findings?
+
+Do not invent evidence. If the papers do not provide enough information, say so.

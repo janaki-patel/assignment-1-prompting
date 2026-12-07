@@ -1,0 +1,22 @@
+
+{
+  "pair_id": "pair_c",
+  "domain": "machine learning and large language models",
+  "paper_a": {
+    "title": "Scaling Laws for Neural Language Models",
+    "authors": "Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B. Brown, Benjamin Chess, Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, Dario Amodei",
+    "year": 2020,
+    "doi_or_url": "https://arxiv.org/abs/2001.08361"
+  },
+  "paper_b": {
+    "title": "Training Compute-Optimal Large Language Models",
+    "authors": "Jordan Hoffmann, Sebastian Borgeaud, Arthur Mensch, Elena Buchatskaya, Trevor Cai, Eliza Rutherford, Diego de Las Casas, Lisa Anne Hendricks, Johannes Welbl, Aidan Clark, Tom Hennigan, Eric Noland, Katie Millican, George van den Driessche, Bogdan Damoc, Aurelia Guy, Simon Osindero, Karen Simonyan, Erich Elsen, Jack W. Rae, Oriol Vinyals, Laurent Sifre",
+    "year": 2022,
+    "doi_or_url": "https://arxiv.org/abs/2203.15556"
+  },
+  "conflicting_claim": "The papers reach different conclusions about how to allocate a fixed training-compute budget. Kaplan et al. argue that compute-efficient training favours very large models trained on relatively modest amounts of data and stopped before convergence. Hoffmann et al. argue that model size and training tokens should be scaled equally, favouring smaller models trained on substantially more data.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Kaplan et al. report that larger models are more sample-efficient and that optimal compute allocation involves training very large models on relatively modest amounts of data, stopping significantly before convergence.",
+  "evidence_b": "Hoffmann et al. report that model size and training tokens should be scaled equally for compute-optimal training. They demonstrate this with Chinchilla, a 70-billion-parameter model trained on 1.4 trillion tokens, which outperforms the 280-billion-parameter Gopher model using the same training-compute budget.",
+  "explanation": "Both papers investigate how to allocate a fixed computational budget when training language models. Kaplan et al. conclude that larger models trained on relatively less data are more compute-efficient. Hoffmann et al. challenge this allocation and find that models should be trained on proportionally more tokens as their size increases. Their Chinchilla experiment demonstrates that a smaller model trained on more data can outperform a much larger model under the same compute budget. This is a methodological disagreement because the studies use different empirical analyses and derive different compute-optimal scaling recommendations. The later study challenges the earlier allocation strategy, but the disagreement should not be interpreted as a complete contradiction of every scaling relationship reported by Kaplan et al."
+}

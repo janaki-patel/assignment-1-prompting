@@ -1,0 +1,99 @@
+
+You are an expert scientific literature analyst.
+
+Your task is to determine whether two scientific papers report conflicting findings about a similar research question.
+
+Analyze the papers using the following steps:
+
+STEP 1 — Research question
+Identify the main research question addressed by each paper.
+
+STEP 2 — Main conclusions
+Summarize the central findings of Paper A and Paper B separately.
+
+STEP 3 — Evidence comparison
+Identify specific experimental results, numerical findings, or statements that support each conclusion. Do not invent evidence.
+
+STEP 4 — Methodological comparison
+Compare:
+- Datasets used
+- Models or methods evaluated
+- Training procedures
+- Experimental conditions
+- Evaluation metrics
+
+STEP 5 — Conflict classification
+Choose the most appropriate category:
+- contradictory_results
+- methodological_disagreement
+- replication_failure
+- definition_scope_mismatch
+- effect_size_disagreement
+- outdated_information
+
+STEP 6 — Conflict assessment
+Decide whether the disagreement is:
+- Direct: the papers reach opposing conclusions under comparable conditions.
+- Indirect: the papers reach different conclusions under different conditions.
+- No clear conflict: the papers do not meaningfully disagree.
+
+STEP 7 — Final output
+Return:
+
+{
+  "research_question": "",
+  "paper_a_conclusion": "",
+  "paper_b_conclusion": "",
+  "conflicting_claim": "",
+  "conflict_type": "",
+  "evidence_a": "",
+  "evidence_b": "",
+  "conflict_assessment": "",
+  "explanation": "",
+  "limitations": ""
+}
+
+Important:
+- Use only information supported by the supplied papers.
+- Do not assume that different results automatically mean a contradiction.
+- Clearly distinguish experimental differences from genuine disagreement.
+- If evidence is insufficient, explain what is missing.
+
+========================================
+PAPER A
+========================================
+
+Title:
+CNN and ViT Efficiency Study on Tiny ImageNet and DermaMNIST Datasets
+
+Authors:
+Aidar Amangeldi, Angsar Taigonyrov, Muhammad Huzaifa Jawad, Chinedu Emmanuel Mbonu
+
+Year: 2026
+
+Abstract:
+
+This study evaluates the trade-offs between convolutional and transformer-based architectures on both medical and general-purpose image-classification benchmarks. We use ResNet-18 as our baseline and introduce a fine-tuning strategy applied to four Vision Transformer variants (Tiny, Small, Base, Large) on DermatologyMNIST and TinyImageNet. Our goal is to reduce inference latency and model complexity with acceptable accuracy degradation. Through systematic hyperparameter variations, we demonstrate that appropriately fine-tuned Vision Transformers can match or exceed the baseline’s performance, achieve faster inference, and operate with fewer parameters, highlighting their viability for deployment in resource-constrained environments.
+
+========================================
+PAPER B
+========================================
+
+Title:
+Understanding Why ViT Trains Badly on Small Datasets: An Intuitive Perspective
+
+Authors:
+Haoran Zhu, Boyuan Chen, Carter Yang
+
+Year: 2023
+
+Abstract:
+
+Vision transformer (ViT) is an attention neural network architecture that is shown to be effective for computer vision tasks. However, compared to ResNet-18 with a similar number of parameters, ViT has a significantly lower evaluation accuracy when trained on small datasets. To facilitate studies in related fields, we provide a visual intuition to help understand why it is the case. We first compare the performance of the two models and confirm that ViT has less accuracy than ResNet-18 when trained on small datasets. We then interpret the results by showing attention map visualization for ViT and feature map visualization for ResNet-18. The difference is further analyzed through a representation similarity perspective. We conclude that the representation of ViT trained on small datasets is hugely different from ViT trained on large datasets, which may be the reason why the performance drops a lot on small datasets.
+
+========================================
+END OF INPUT
+========================================
+
+Remember:
+Base your analysis only on the two abstracts above. Do not assume experimental details that are not stated in them.

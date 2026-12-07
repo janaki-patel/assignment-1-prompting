@@ -1,0 +1,29 @@
+
+PAIR A — CNN vs Vision Transformer
+
+RESEARCH QUESTION:
+How well do Vision Transformers (ViTs) perform compared with ResNet-18 on relatively small image-classification datasets?
+
+==============================
+PAPER A
+==============================
+
+Title:
+CNN and ViT Efficiency Study on Tiny ImageNet and DermaMNIST Datasets
+
+Year: 2026
+
+Abstract:
+This study evaluates the trade-offs between convolutional and transformer-based architectures on both medical and general-purpose image-classification benchmarks. We use ResNet-18 as our baseline and introduce a fine-tuning strategy applied to four Vision Transformer variants (Tiny, Small, Base, Large) on DermatologyMNIST and TinyImageNet. Our goal is to reduce inference latency and model complexity with acceptable accuracy degradation. Through systematic hyperparameter variations, we demonstrate that appropriately fine-tuned Vision Transformers can match or exceed the baseline’s performance, achieve faster inference, and operate with fewer parameters, highlighting their viability for deployment in resource-constrained environments.
+
+==============================
+PAPER B
+==============================
+
+Title:
+Understanding Why ViT Trains Badly on Small Datasets: An Intuitive Perspective
+
+Year: 2023
+
+Abstract:
+Vision transformer (ViT) is an attention neural network architecture that is shown to be effective for computer vision tasks. However, compared to ResNet-18 with a similar number of parameters, ViT has a significantly lower evaluation accuracy when trained on small datasets. To facilitate studies in related fields, we provide a visual intuition to help understand why it is the case. We first compare the performance of the two models and confirm that ViT has less accuracy than ResNet-18 when trained on small datasets. We then interpret the results by showing attention map visualization for ViT and feature map visualization for ResNet-18. The difference is further analyzed through a representation similarity perspective. We conclude that the representation of ViT trained on small datasets is hugely different from ViT trained on large datasets, which may be the reason why the performance drops a lot on small datasets.

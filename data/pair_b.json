@@ -1,0 +1,22 @@
+
+{
+  "pair_id": "pair_b",
+  "domain": "natural language processing and explainable AI",
+  "paper_a": {
+    "title": "Attention is not Explanation",
+    "authors": "Sarthak Jain, Byron C. Wallace",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1902.10186"
+  },
+  "paper_b": {
+    "title": "Attention is not not Explanation",
+    "authors": "Sarah Wiegreffe, Yuval Pinter",
+    "year": 2019,
+    "doi_or_url": "https://arxiv.org/abs/1908.04626"
+  },
+  "conflicting_claim": "The papers disagree about whether attention weights can serve as meaningful explanations of neural NLP model predictions. Paper A concludes that standard attention weights generally do not provide meaningful explanations. Paper B challenges this conclusion, arguing that whether attention qualifies as an explanation depends on its definition and on using more rigorous evaluation methods.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Jain and Wallace report that learned attention weights are frequently uncorrelated with gradient-based feature-importance measures and that substantially different attention distributions can produce equivalent predictions. They conclude that standard attention modules should not be treated as meaningful explanations.",
+  "evidence_b": "Wiegreffe and Pinter argue that the conclusion depends on the definition of explanation and propose four alternative tests: a uniform-weights baseline, variance calibration across random seeds, a diagnostic framework using frozen pretrained-model weights, and end-to-end adversarial attention training. They argue that the earlier work does not disprove attention's usefulness for explainability.",
+  "explanation": "Both papers investigate whether attention weights can explain neural NLP model predictions. Jain and Wallace conclude that standard attention weights are generally unreliable as explanations, based on their experiments comparing attention with feature-importance measures and alternative attention distributions. Wiegreffe and Pinter challenge the strength of this conclusion, arguing that it depends on how explanation is defined and that the experimental design must account for the full model. They propose alternative evaluation tests and argue that attention can still provide meaningful interpretations under some conditions. This is primarily a methodological disagreement because the papers differ in their assumptions, definitions, and evaluation procedures. The second paper challenges the interpretation and generality of the first paper's findings rather than simply showing the opposite result under identical conditions."
+}

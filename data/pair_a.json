@@ -1,0 +1,22 @@
+{
+  "pair_id": "pair_a",
+  "domain": "computer vision and image classification",
+
+  "paper_a": {
+    "title": "CNN and ViT Efficiency Study on Tiny ImageNet and DermaMNIST Datasets",
+    "authors": "Aidar Amangeldi, Angsar Taigonyrov, Muhammad Huzaifa Jawad, Chinedu Emmanuel Mbonu",
+    "year": 2026,
+    "doi_or_url": "https://arxiv.org/abs/2505.08259"
+ },
+  "paper_b": {
+    "title": "Understanding Why ViT Trains Badly on Small Datasets: An Intuitive Perspective",
+    "authors": "Haoran Zhu, Boyuan Chen, Carter Yang",
+    "year": 2023,
+    "doi_or_url": "https://arxiv.org/abs/2302.03751"
+ },
+  "conflicting_claim": "The papers report different conclusions about the performance of Vision Transformers compared with ResNet-18 on small image-classification datasets. Paper A finds that selected fine-tuned ViT models can match or outperform ResNet-18 on Tiny ImageNet and DermaMNIST, whereas Paper B finds that ViT performs worse than ResNet-18 on CIFAR-10 and CIFAR-100 when trained from scratch. The difference may depend on the datasets, model configurations, and training strategies used.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "On Tiny ImageNet, ViT-Small (P16) achieved 88.73% accuracy compared with 86.47% for ResNet-18. On DermaMNIST, ViT-Small (P16) achieved 81.56% compared with 80.26% for ResNet-18.",
+  "evidence_b": "In Table 1, after training from scratch for 500 epochs, ViT achieved 81.36% accuracy compared with 92.8% for ResNet-18 on CIFAR-10, and 54.31% compared with 70.7% on CIFAR-100. On SVHN, ViT achieved 95.17% compared with 95.78% for ResNet-18, showing similar performance.",
+  "explanation": "The two papers investigate the comparative performance of Vision Transformers (ViTs) and ResNet-18 on relatively small image-classification datasets but report different findings. Paper A demonstrates that selected fine-tuned ViT configurations can match or outperform ResNet-18 on Tiny ImageNet and DermaMNIST. In contrast, Paper B reports that ViT performs considerably worse than ResNet-18 on CIFAR-10 and CIFAR-100 when both models are trained from scratch, although their performance is similar on SVHN. This disagreement can be classified as a methodological disagreement because the studies employ different experimental approaches, particularly regarding training strategies, model configurations, and datasets. These differences may contribute to the contrasting conclusions. However, this is not a direct contradiction because the studies do not evaluate the models under identical experimental conditions. The findings therefore suggest that ViT performance may depend on dataset characteristics and training methodology rather than establishing that one paper disproves the other. A controlled comparison using the same datasets and comparable training configurations would be necessary to determine the extent of the disagreement."
+}
